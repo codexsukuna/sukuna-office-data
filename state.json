@@ -3,6 +3,8 @@
   "sel": 3,
   "dataset": [],
   "logs": [
+    "9:51:31 pm — Zara ne sign, plate, bhasha, building scan kiye. +10 coins.",
+    "9:51:29 pm — Meera ne location photo dataset me layi. +10 coins.",
     "9:51:20 pm — Pipeline complete. Data repo me auto-save ho raha hai.",
     "9:51:19 pm — Kabir ne final report approve ki. +10 coins.",
     "9:51:16 pm — Vikram ne test photo check + quality score diya. +10 coins.",
@@ -23,10 +25,10 @@
       "done": 1
     },
     "Meera": {
-      "coins": 60,
-      "mood": 82,
-      "energy": 77,
-      "done": 1
+      "coins": 70,
+      "mood": 84,
+      "energy": 69,
+      "done": 2
     },
     "Arjun": {
       "coins": 60,
@@ -35,10 +37,10 @@
       "done": 1
     },
     "Zara": {
-      "coins": 60,
-      "mood": 82,
-      "energy": 77,
-      "done": 1
+      "coins": 70,
+      "mood": 84,
+      "energy": 69,
+      "done": 2
     },
     "Dev": {
       "coins": 60,
