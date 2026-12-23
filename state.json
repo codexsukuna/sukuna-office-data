@@ -1,40 +1,50 @@
 {
   "shift": "day",
-  "sel": 0,
+  "sel": 3,
   "dataset": [],
   "logs": [
+    "9:51:20 pm — Pipeline complete. Data repo me auto-save ho raha hai.",
+    "9:51:19 pm — Kabir ne final report approve ki. +10 coins.",
+    "9:51:16 pm — Vikram ne test photo check + quality score diya. +10 coins.",
+    "9:51:14 pm — Dev ne training job Codespace queue me dala. +10 coins.",
+    "9:51:11 pm — Arjun ne model code update kiya. +10 coins.",
+    "9:51:08 pm — Zara ne sign, plate, bhasha, building scan kiye. +10 coins.",
+    "9:51:05 pm — Meera ne location photo dataset me layi. +10 coins.",
+    "9:50:59 pm — GitHub connect ho gaya: codexsukuna/sukuna-office-data",
+    "9:50:59 pm — Codespace: sukun-video-studio-5vp965jv5vvjfvj9j · Shutdown",
+    "9:50:58 pm — Data repo me save ho gaya: codexsukuna/sukuna-office-data",
     "Office khula. 14 fixed agents ready hain — 7 din, 7 raat."
   ],
   "agents": {
     "Kabir": {
-      "coins": 50,
-      "mood": 80,
-      "energy": 85,
-      "done": 0
+      "coins": 60,
+      "mood": 82,
+      "energy": 77,
+      "done": 1
     },
     "Meera": {
-      "coins": 50,
-      "mood": 80,
-      "energy": 85,
-      "done": 0
+      "coins": 60,
+      "mood": 82,
+      "energy": 77,
+      "done": 1
     },
     "Arjun": {
-      "coins": 50,
-      "mood": 80,
-      "energy": 85,
-      "done": 0
+      "coins": 60,
+      "mood": 82,
+      "energy": 77,
+      "done": 1
     },
     "Zara": {
-      "coins": 50,
-      "mood": 80,
-      "energy": 85,
-      "done": 0
+      "coins": 60,
+      "mood": 82,
+      "energy": 77,
+      "done": 1
     },
     "Dev": {
-      "coins": 50,
-      "mood": 80,
-      "energy": 85,
-      "done": 0
+      "coins": 60,
+      "mood": 82,
+      "energy": 77,
+      "done": 1
     },
     "Sana": {
       "coins": 50,
@@ -43,10 +53,10 @@
       "done": 0
     },
     "Vikram": {
-      "coins": 50,
-      "mood": 80,
-      "energy": 85,
-      "done": 0
+      "coins": 60,
+      "mood": 82,
+      "energy": 77,
+      "done": 1
     },
     "Rohan": {
       "coins": 50,
@@ -95,8 +105,8 @@
     "owner": "codexsukuna",
     "repo": "sukuna-office-data",
     "used": 0,
-    "lastCheck": 0,
-    "csName": "",
-    "csState": ""
+    "lastCheck": 1798042859272,
+    "csName": "sukun-video-studio-5vp965jv5vvjfvj9j",
+    "csState": "Shutdown"
   }
 }
