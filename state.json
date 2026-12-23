@@ -1,53 +1,36 @@
 {
   "shift": "day",
-  "sel": 3,
-  "dataset": [],
-  "logs": [
-    "9:51:45 pm — Codespace: sukun-video-studio-5vp965jv5vvjfvj9j · Shutdown",
-    "9:51:31 pm — Zara ne sign, plate, bhasha, building scan kiye. +10 coins.",
-    "9:51:29 pm — Meera ne location photo dataset me layi. +10 coins.",
-    "9:51:20 pm — Pipeline complete. Data repo me auto-save ho raha hai.",
-    "9:51:19 pm — Kabir ne final report approve ki. +10 coins.",
-    "9:51:16 pm — Vikram ne test photo check + quality score diya. +10 coins.",
-    "9:51:14 pm — Dev ne training job Codespace queue me dala. +10 coins.",
-    "9:51:11 pm — Arjun ne model code update kiya. +10 coins.",
-    "9:51:08 pm — Zara ne sign, plate, bhasha, building scan kiye. +10 coins.",
-    "9:51:05 pm — Meera ne location photo dataset me layi. +10 coins.",
-    "9:50:59 pm — GitHub connect ho gaya: codexsukuna/sukuna-office-data",
-    "9:50:59 pm — Codespace: sukun-video-studio-5vp965jv5vvjfvj9j · Shutdown",
-    "9:50:58 pm — Data repo me save ho gaya: codexsukuna/sukuna-office-data",
-    "Office khula. 14 fixed agents ready hain — 7 din, 7 raat."
-  ],
+  "sel": 5,
   "agents": {
     "Kabir": {
-      "coins": 60,
-      "mood": 82,
-      "energy": 77,
-      "done": 1
+      "coins": 70,
+      "mood": 85,
+      "energy": 73,
+      "done": 2
     },
     "Meera": {
-      "coins": 70,
-      "mood": 84,
-      "energy": 69,
-      "done": 2
+      "coins": 80,
+      "mood": 87,
+      "energy": 65,
+      "done": 3
     },
     "Arjun": {
-      "coins": 60,
-      "mood": 82,
-      "energy": 77,
-      "done": 1
-    },
-    "Zara": {
       "coins": 70,
-      "mood": 84,
-      "energy": 69,
+      "mood": 85,
+      "energy": 73,
       "done": 2
     },
+    "Zara": {
+      "coins": 80,
+      "mood": 87,
+      "energy": 65,
+      "done": 3
+    },
     "Dev": {
-      "coins": 60,
-      "mood": 82,
-      "energy": 77,
-      "done": 1
+      "coins": 70,
+      "mood": 85,
+      "energy": 73,
+      "done": 2
     },
     "Sana": {
       "coins": 50,
@@ -56,10 +39,10 @@
       "done": 0
     },
     "Vikram": {
-      "coins": 60,
-      "mood": 82,
-      "energy": 77,
-      "done": 1
+      "coins": 70,
+      "mood": 85,
+      "energy": 73,
+      "done": 2
     },
     "Rohan": {
       "coins": 50,
@@ -104,12 +87,40 @@
       "done": 0
     }
   },
+  "dataset": [],
+  "logs": [
+    "10:06 pm — Kabir: Final report approve ki! (+10 coins)",
+    "10:06 pm — Vikram: Test photo aur score check kiya. (+10 coins)",
+    "10:06 pm — Dev: Batch training queue mein dala. (+10 coins)",
+    "10:05 pm — Arjun: Vision classifier code update kiya. (+10 coins)",
+    "10:05 pm — Zara: Sign board & plate scan kiya. (+10 coins)",
+    "10:05 pm — Meera: Nayi city photos layi hoon. (+10 coins)",
+    "10:05 pm — GitHub connected: codexsukuna/sukuna-office-data (existing repo).",
+    "9:51:45 pm — Codespace: sukun-video-studio-5vp965jv5vvjfvj9j · Shutdown",
+    "9:51:31 pm — Zara ne sign, plate, bhasha, building scan kiye. +10 coins.",
+    "9:51:29 pm — Meera ne location photo dataset me layi. +10 coins.",
+    "9:51:20 pm — Pipeline complete. Data repo me auto-save ho raha hai.",
+    "9:51:19 pm — Kabir ne final report approve ki. +10 coins.",
+    "9:51:16 pm — Vikram ne test photo check + quality score diya. +10 coins.",
+    "9:51:14 pm — Dev ne training job Codespace queue me dala. +10 coins.",
+    "9:51:11 pm — Arjun ne model code update kiya. +10 coins.",
+    "9:51:08 pm — Zara ne sign, plate, bhasha, building scan kiye. +10 coins.",
+    "9:51:05 pm — Meera ne location photo dataset me layi. +10 coins.",
+    "9:50:59 pm — GitHub connect ho gaya: codexsukuna/sukuna-office-data",
+    "9:50:59 pm — Codespace: sukun-video-studio-5vp965jv5vvjfvj9j · Shutdown",
+    "9:50:58 pm — Data repo me save ho gaya: codexsukuna/sukuna-office-data",
+    "Office khula. 14 fixed agents ready hain — 7 din, 7 raat."
+  ],
   "gh": {
     "owner": "codexsukuna",
     "repo": "sukuna-office-data",
     "used": 0,
     "lastCheck": 1798042905663,
     "csName": "sukun-video-studio-5vp965jv5vvjfvj9j",
-    "csState": "Shutdown"
-  }
+    "csState": "Shutdown",
+    "isPublic": true,
+    "coreCount": 2,
+    "monthlyLimit": 120
+  },
+  "tripPhotos": []
 }
