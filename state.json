@@ -1,48 +1,48 @@
 {
   "shift": "day",
-  "sel": 5,
+  "sel": 3,
   "agents": {
     "Kabir": {
-      "coins": 80,
-      "mood": 88,
-      "energy": 69,
-      "done": 3
+      "coins": 100,
+      "mood": 94,
+      "energy": 61,
+      "done": 5
     },
     "Meera": {
-      "coins": 110,
-      "mood": 96,
-      "energy": 53,
-      "done": 6
+      "coins": 170,
+      "mood": 100,
+      "energy": 29,
+      "done": 12
     },
     "Arjun": {
-      "coins": 80,
-      "mood": 88,
-      "energy": 69,
-      "done": 3
+      "coins": 120,
+      "mood": 100,
+      "energy": 53,
+      "done": 7
     },
     "Zara": {
-      "coins": 90,
-      "mood": 90,
-      "energy": 61,
-      "done": 4
+      "coins": 150,
+      "mood": 100,
+      "energy": 37,
+      "done": 10
     },
     "Dev": {
-      "coins": 80,
-      "mood": 88,
-      "energy": 69,
-      "done": 3
+      "coins": 120,
+      "mood": 100,
+      "energy": 53,
+      "done": 7
     },
     "Sana": {
-      "coins": 60,
-      "mood": 83,
-      "energy": 81,
-      "done": 1
+      "coins": 80,
+      "mood": 89,
+      "energy": 73,
+      "done": 3
     },
     "Vikram": {
-      "coins": 80,
-      "mood": 88,
-      "energy": 69,
-      "done": 3
+      "coins": 100,
+      "mood": 94,
+      "energy": 61,
+      "done": 5
     },
     "Rohan": {
       "coins": 50,
@@ -89,16 +89,52 @@
   },
   "dataset": [],
   "logs": [
-    "10:44 pm — Meera: Nayi city photos layi hoon. (+10 coins)",
-    "10:44 pm — Kabir: Final report approve ki! (+10 coins)",
-    "10:44 pm — Vikram: Test photo aur score check kiya. (+10 coins)",
-    "10:44 pm — Sana: Office vector layout clean rakha. (+10 coins)",
-    "10:44 pm — Dev: Batch training queue mein dala. (+10 coins)",
-    "10:44 pm — Arjun: Vision classifier code update kiya. (+10 coins)",
-    "10:43 pm — Zara: Sign board & plate scan kiya. (+10 coins)",
-    "10:43 pm — Meera: Nayi city photos layi hoon. (+10 coins)",
-    "10:36 pm — Meera: Nayi city photos layi hoon. (+10 coins)",
-    "10:36 pm — Continuous auto-work CHALU hua (shift apne aap badlegi).",
+    "11:05 pm — Zara: Arjun, Bengaluru ke sign boards & plates tag kar diye! (+10 coins)",
+    "11:05 pm — Meera → Dev: 5 photos ka batch (#2) deliver kiya (queue: 5).",
+    "11:05 pm — Meera: Dev bhai, Jaipur-Delhi ki 5 nayi photos ka batch laayi hoon! (+10 coins)",
+    "11:04 pm — Kabir: Cycle #2 pass! Day 1/7 track par hai. (+10 coins)",
+    "11:02 pm — Telegram bot connected: @Illegal_Super_ai_bot.",
+    "11:02 pm — Vikram: Kabir sir, batch #1 QA pass hai — koi private tag nahi. (+10 coins)",
+    "11:02 pm — Sana: Vikram, duplicates hata diye aur layout crisp hai. (+10 coins)",
+    "11:02 pm — Dev: 5 photos Cloud Codespace par training mein process hui (total: 5).",
+    "11:02 pm — Dev: Sana, 5 photos ka batch queue se pass ho gaya! (+10 coins)",
+    "11:01 pm — Arjun: Checkpoint save fix daal diya — ab batch fast chalega. (+10 coins)",
+    "11:01 pm — Zara: Regional bhasha tags clean hain — model input mein jod do. (+10 coins)",
+    "11:01 pm — Meera → Dev: 5 photos ka batch (#1) deliver kiya (queue: 5).",
+    "11:01 pm — Meera: 5 verified photos download karke laayi hoon, queue mein laga do! (+10 coins)",
+    "11:00 pm — Meera: Nayi city photos layi hoon. (+10 coins)",
+    "10:58 pm — Meera: Nayi city photos layi hoon. (+10 coins)",
+    "10:43 pm — Dev: Batch training queue mein dala. (+10 coins)",
+    "10:42 pm — Arjun: Vision classifier code update kiya. (+10 coins)",
+    "10:42 pm — Zara: Sign board & plate scan kiya. (+10 coins)",
+    "10:42 pm — Meera: Nayi city photos layi hoon. (+10 coins)",
+    "10:41 pm — Kabir: Final report approve ki! (+10 coins)",
+    "10:39 pm — Vikram: Test photo aur score check kiya. (+10 coins)",
+    "10:39 pm — Sana: Office vector layout clean rakha. (+10 coins)",
+    "10:39 pm — Dev: Batch training queue mein dala. (+10 coins)",
+    "10:39 pm — Arjun: Vision classifier code update kiya. (+10 coins)",
+    "10:39 pm — Zara: Sign board & plate scan kiya. (+10 coins)",
+    "10:38 pm — Meera: Nayi city photos layi hoon. (+10 coins)",
+    "10:38 pm — Sana: Office vector layout clean rakha. (+10 coins)",
+    "10:38 pm — Dev: Batch training queue mein dala. (+10 coins)",
+    "10:38 pm — Arjun: Vision classifier code update kiya. (+10 coins)",
+    "10:38 pm — Codespace start/create: sukun-video-studio-5vp965jv5vvjfvj9j (Available).",
+    "10:38 pm — Zara: Sign board & plate scan kiya. (+10 coins)",
+    "10:38 pm — Codespace start/create: sukun-video-studio-5vp965jv5vvjfvj9j (Available).",
+    "10:37 pm — Meera: Nayi city photos layi hoon. (+10 coins)",
+    "10:37 pm — Continuous auto-work CHALU hua (shift apne aap badlegi).",
+    "10:37 pm — Auto-work PAUSE kiya gaya.",
+    "10:37 pm — Continuous auto-work CHALU hua (shift apne aap badlegi).",
+    "10:31 pm — Zara: Sign board & plate scan kiya. (+10 coins)",
+    "10:30 pm — Meera: Nayi city photos layi hoon. (+10 coins)",
+    "10:30 pm — Kabir: Final report approve ki! (+10 coins)",
+    "10:29 pm — Vikram: Test photo aur score check kiya. (+10 coins)",
+    "10:29 pm — Dev: Batch training queue mein dala. (+10 coins)",
+    "10:29 pm — Codespace start/create: sukun-video-studio-5vp965jv5vvjfvj9j (Shutdown).",
+    "10:29 pm — Arjun: Vision classifier code update kiya. (+10 coins)",
+    "10:29 pm — Zara: Sign board & plate scan kiya. (+10 coins)",
+    "10:29 pm — Meera: Nayi city photos layi hoon. (+10 coins)",
+    "10:28 pm — GitHub connected: codexsukuna/sukuna-office-data (existing repo).",
     "10:06 pm — Kabir: Final report approve ki! (+10 coins)",
     "10:06 pm — Vikram: Test photo aur score check kiya. (+10 coins)",
     "10:06 pm — Dev: Batch training queue mein dala. (+10 coins)",
@@ -124,15 +160,25 @@
   "gh": {
     "owner": "codexsukuna",
     "repo": "sukuna-office-data",
-    "used": 0,
-    "lastCheck": 1798042905663,
+    "used": 2.37,
+    "lastCheck": 1798047333402,
     "csName": "sukun-video-studio-5vp965jv5vvjfvj9j",
-    "csState": "Shutdown",
+    "csState": "Available",
     "isPublic": true,
-    "coreCount": 2,
+    "coreCount": 4,
     "monthlyLimit": 120
   },
   "tripPhotos": [],
   "autoRun": true,
-  "cycleCount": 1
+  "cycleCount": 2,
+  "training": {
+    "queuedImages": 5,
+    "trainedImages": 5,
+    "batchCount": 2,
+    "lastBatchLabel": "Batch #2 · 5 photos (Meera → Dev)",
+    "activeStatus": "batch_delivered",
+    "weekNumber": 1,
+    "dayOfWeek": 1,
+    "weeklyMeetingsDone": 0
+  }
 }
