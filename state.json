@@ -1,0 +1,102 @@
+{
+  "shift": "day",
+  "sel": 0,
+  "dataset": [],
+  "logs": [
+    "Office khula. 14 fixed agents ready hain — 7 din, 7 raat."
+  ],
+  "agents": {
+    "Kabir": {
+      "coins": 50,
+      "mood": 80,
+      "energy": 85,
+      "done": 0
+    },
+    "Meera": {
+      "coins": 50,
+      "mood": 80,
+      "energy": 85,
+      "done": 0
+    },
+    "Arjun": {
+      "coins": 50,
+      "mood": 80,
+      "energy": 85,
+      "done": 0
+    },
+    "Zara": {
+      "coins": 50,
+      "mood": 80,
+      "energy": 85,
+      "done": 0
+    },
+    "Dev": {
+      "coins": 50,
+      "mood": 80,
+      "energy": 85,
+      "done": 0
+    },
+    "Sana": {
+      "coins": 50,
+      "mood": 80,
+      "energy": 85,
+      "done": 0
+    },
+    "Vikram": {
+      "coins": 50,
+      "mood": 80,
+      "energy": 85,
+      "done": 0
+    },
+    "Rohan": {
+      "coins": 50,
+      "mood": 80,
+      "energy": 85,
+      "done": 0
+    },
+    "Priya": {
+      "coins": 50,
+      "mood": 80,
+      "energy": 85,
+      "done": 0
+    },
+    "Aman": {
+      "coins": 50,
+      "mood": 80,
+      "energy": 85,
+      "done": 0
+    },
+    "Kavita": {
+      "coins": 50,
+      "mood": 80,
+      "energy": 85,
+      "done": 0
+    },
+    "Rahul": {
+      "coins": 50,
+      "mood": 80,
+      "energy": 85,
+      "done": 0
+    },
+    "Neha": {
+      "coins": 50,
+      "mood": 80,
+      "energy": 85,
+      "done": 0
+    },
+    "Sameer": {
+      "coins": 50,
+      "mood": 80,
+      "energy": 85,
+      "done": 0
+    }
+  },
+  "gh": {
+    "owner": "codexsukuna",
+    "repo": "sukuna-office-data",
+    "used": 0,
+    "lastCheck": 0,
+    "csName": "",
+    "csState": ""
+  }
+}
