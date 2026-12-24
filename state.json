@@ -9,34 +9,34 @@
       "done": 5
     },
     "Meera": {
-      "coins": 170,
+      "coins": 180,
       "mood": 100,
-      "energy": 29,
-      "done": 12
+      "energy": 25,
+      "done": 13
     },
     "Arjun": {
-      "coins": 120,
+      "coins": 140,
       "mood": 100,
-      "energy": 53,
-      "done": 7
+      "energy": 45,
+      "done": 9
     },
     "Zara": {
-      "coins": 150,
+      "coins": 160,
       "mood": 100,
-      "energy": 37,
-      "done": 10
+      "energy": 33,
+      "done": 11
     },
     "Dev": {
-      "coins": 120,
+      "coins": 140,
       "mood": 100,
-      "energy": 53,
-      "done": 7
+      "energy": 45,
+      "done": 9
     },
     "Sana": {
-      "coins": 80,
-      "mood": 89,
-      "energy": 73,
-      "done": 3
+      "coins": 100,
+      "mood": 95,
+      "energy": 65,
+      "done": 5
     },
     "Vikram": {
       "coins": 100,
@@ -89,6 +89,18 @@
   },
   "dataset": [],
   "logs": [
+    "8:32 am — Sana: Sab boards update ho gaye — ek baar final check kar lo. (+10 coins)",
+    "8:32 am — Telegram bot connected: @Illegal_Super_ai_bot.",
+    "8:31 am — Dev: 5 photos Cloud Codespace par training mein process hui (total: 15).",
+    "8:31 am — Dev: Batch log update hai — duplicate records ek baar check kar lo. (+10 coins)",
+    "8:31 am — Arjun: Dev, updated classifier code & config ready hai! (+10 coins)",
+    "8:31 am — Zara: Arjun, Bengaluru ke sign boards & plates tag kar diye! (+10 coins)",
+    "8:31 am — Meera → Dev: 5 photos ka batch (#3) deliver kiya (queue: 5).",
+    "8:31 am — Meera: Dev bhai, Jaipur-Delhi ki 5 nayi photos ka batch laayi hoon! (+10 coins)",
+    "11:07 pm — Sana: Sab boards update ho gaye — ek baar final check kar lo. (+10 coins)",
+    "11:06 pm — Dev: 5 photos Cloud Codespace par training mein process hui (total: 10).",
+    "11:06 pm — Dev: Batch log update hai — duplicate records ek baar check kar lo. (+10 coins)",
+    "11:06 pm — Arjun: Dev, updated classifier code & config ready hai! (+10 coins)",
     "11:05 pm — Zara: Arjun, Bengaluru ke sign boards & plates tag kar diye! (+10 coins)",
     "11:05 pm — Meera → Dev: 5 photos ka batch (#2) deliver kiya (queue: 5).",
     "11:05 pm — Meera: Dev bhai, Jaipur-Delhi ki 5 nayi photos ka batch laayi hoon! (+10 coins)",
@@ -160,8 +172,8 @@
   "gh": {
     "owner": "codexsukuna",
     "repo": "sukuna-office-data",
-    "used": 2.37,
-    "lastCheck": 1798047333402,
+    "used": 40.16,
+    "lastCheck": 1798081341180,
     "csName": "sukun-video-studio-5vp965jv5vvjfvj9j",
     "csState": "Available",
     "isPublic": true,
@@ -172,11 +184,11 @@
   "autoRun": true,
   "cycleCount": 2,
   "training": {
-    "queuedImages": 5,
-    "trainedImages": 5,
-    "batchCount": 2,
-    "lastBatchLabel": "Batch #2 · 5 photos (Meera → Dev)",
-    "activeStatus": "batch_delivered",
+    "queuedImages": 0,
+    "trainedImages": 15,
+    "batchCount": 3,
+    "lastBatchLabel": "Batch #3 · 5 photos (Meera → Dev)",
+    "activeStatus": "training_running",
     "weekNumber": 1,
     "dayOfWeek": 1,
     "weeklyMeetingsDone": 0
