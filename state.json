@@ -3,10 +3,10 @@
   "sel": 0,
   "agents": {
     "Kabir": {
-      "coins": 110,
+      "coins": 120,
       "mood": 100,
-      "energy": 77,
-      "done": 6
+      "energy": 73,
+      "done": 7
     },
     "Meera": {
       "coins": 190,
@@ -27,22 +27,22 @@
       "done": 12
     },
     "Dev": {
-      "coins": 140,
+      "coins": 150,
       "mood": 100,
-      "energy": 65,
-      "done": 9
+      "energy": 61,
+      "done": 10
     },
     "Sana": {
-      "coins": 100,
-      "mood": 100,
-      "energy": 85,
-      "done": 5
-    },
-    "Vikram": {
       "coins": 110,
       "mood": 100,
-      "energy": 77,
+      "energy": 81,
       "done": 6
+    },
+    "Vikram": {
+      "coins": 120,
+      "mood": 100,
+      "energy": 73,
+      "done": 7
     },
     "Rohan": {
       "coins": 50,
@@ -89,6 +89,11 @@
   },
   "dataset": [],
   "logs": [
+    "9:51 am — Kabir: Cycle #4 pass! Day 1/7 track par hai. (+10 coins)",
+    "9:50 am — Vikram: Kabir sir, batch #4 QA pass hai — koi private tag nahi. (+10 coins)",
+    "9:50 am — Sana: Vikram, duplicates hata diye aur layout crisp hai. (+10 coins)",
+    "9:50 am — Dev: 5 photos Cloud Codespace par training mein process hui (total: 20).",
+    "9:50 am — Dev: Sana, 5 photos ka batch queue se pass ho gaya! (+10 coins)",
     "8:48 am — Arjun: Checkpoint save fix daal diya — ab batch fast chalega. (+10 coins)",
     "8:48 am — Team Trip #1 complete — sabka mood 100%, photo board par lagi.",
     "8:48 am — Zara: Regional bhasha tags clean hain — model input mein jod do. (+10 coins)",
@@ -163,18 +168,13 @@
     "10:05 pm — Zara: Sign board & plate scan kiya. (+10 coins)",
     "10:05 pm — Meera: Nayi city photos layi hoon. (+10 coins)",
     "10:05 pm — GitHub connected: codexsukuna/sukuna-office-data (existing repo).",
-    "9:51:45 pm — Codespace: sukun-video-studio-5vp965jv5vvjfvj9j · Shutdown",
-    "9:51:31 pm — Zara ne sign, plate, bhasha, building scan kiye. +10 coins.",
-    "9:51:29 pm — Meera ne location photo dataset me layi. +10 coins.",
-    "9:51:20 pm — Pipeline complete. Data repo me auto-save ho raha hai.",
-    "9:51:19 pm — Kabir ne final report approve ki. +10 coins.",
-    "9:51:16 pm — Vikram ne test photo check + quality score diya. +10 coins."
+    "9:51:45 pm — Codespace: sukun-video-studio-5vp965jv5vvjfvj9j · Shutdown"
   ],
   "gh": {
     "owner": "codexsukuna",
     "repo": "sukuna-office-data",
-    "used": 41.29,
-    "lastCheck": 1798082348301,
+    "used": 45.44,
+    "lastCheck": 1798086082483,
     "csName": "sukun-video-studio-5vp965jv5vvjfvj9j",
     "csState": "Available",
     "isPublic": true,
@@ -190,13 +190,13 @@
     }
   ],
   "autoRun": true,
-  "cycleCount": 3,
+  "cycleCount": 4,
   "training": {
-    "queuedImages": 5,
-    "trainedImages": 15,
+    "queuedImages": 0,
+    "trainedImages": 20,
     "batchCount": 4,
     "lastBatchLabel": "Batch #4 · 5 photos (Meera → Dev)",
-    "activeStatus": "batch_delivered",
+    "activeStatus": "training_running",
     "weekNumber": 1,
     "dayOfWeek": 1,
     "weeklyMeetingsDone": 0
