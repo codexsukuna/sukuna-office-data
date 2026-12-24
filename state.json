@@ -5,43 +5,43 @@
     "Kabir": {
       "coins": 120,
       "mood": 100,
-      "energy": 73,
+      "energy": 100,
       "done": 7
     },
     "Meera": {
       "coins": 210,
       "mood": 100,
-      "energy": 33,
+      "energy": 100,
       "done": 16
     },
     "Arjun": {
-      "coins": 150,
+      "coins": 160,
       "mood": 100,
-      "energy": 61,
-      "done": 10
+      "energy": 100,
+      "done": 11
     },
     "Zara": {
       "coins": 190,
       "mood": 100,
-      "energy": 41,
+      "energy": 100,
       "done": 14
     },
     "Dev": {
-      "coins": 150,
+      "coins": 160,
       "mood": 100,
-      "energy": 61,
-      "done": 10
+      "energy": 100,
+      "done": 11
     },
     "Sana": {
-      "coins": 110,
+      "coins": 120,
       "mood": 100,
-      "energy": 81,
-      "done": 6
+      "energy": 96,
+      "done": 7
     },
     "Vikram": {
       "coins": 120,
       "mood": 100,
-      "energy": 73,
+      "energy": 100,
       "done": 7
     },
     "Rohan": {
@@ -89,6 +89,17 @@
   },
   "dataset": [],
   "logs": [
+    "11:59 am — Sana: Sab boards update ho gaye — ek baar final check kar lo. (+10 coins)",
+    "11:59 am — Team Trip #6 complete — sabka mood 100%, photo board par lagi.",
+    "11:59 am — Team Trip #5 complete — sabka mood 100%, photo board par lagi.",
+    "11:59 am — Team Trip #4 complete — sabka mood 100%, photo board par lagi.",
+    "11:59 am — Team Trip #3 complete — sabka mood 100%, photo board par lagi.",
+    "11:59 am — Auto-work PAUSE kiya gaya.",
+    "11:59 am — Team Trip #2 complete — sabka mood 100%, photo board par lagi.",
+    "11:59 am — Dev: 5 photos batch queue pass (local prep: 25; real GPU run pending).",
+    "11:59 am — Dev: Batch log update hai — duplicate records ek baar check kar lo. (+10 coins)",
+    "11:58 am — Arjun: Dev, updated classifier code & config ready hai! (+10 coins)",
+    "11:58 am — Codespace roka gaya (sukun-video-studio-5vp965jv5vvjfvj9j).",
     "11:58 am — Zara: Arjun, Lucknow-Varanasi ke sign boards & plates tag kar diye! (+10 coins)",
     "11:58 am — Meera → Dev: 5 photos ka batch (#6) deliver kiya (queue: 10).",
     "11:58 am — Meera: 5 verified photos download karke laayi hoon, queue mein laga do! (+10 coins)",
@@ -157,31 +168,50 @@
     "10:38 pm — Codespace start/create: sukun-video-studio-5vp965jv5vvjfvj9j (Available).",
     "10:37 pm — Meera: Nayi city photos layi hoon. (+10 coins)",
     "10:37 pm — Continuous auto-work CHALU hua (shift apne aap badlegi).",
-    "10:37 pm — Auto-work PAUSE kiya gaya.",
-    "10:37 pm — Continuous auto-work CHALU hua (shift apne aap badlegi).",
-    "10:31 pm — Zara: Sign board & plate scan kiya. (+10 coins)",
-    "10:30 pm — Meera: Nayi city photos layi hoon. (+10 coins)",
-    "10:30 pm — Kabir: Final report approve ki! (+10 coins)",
-    "10:29 pm — Vikram: Test photo aur score check kiya. (+10 coins)",
-    "10:29 pm — Dev: Batch training queue mein dala. (+10 coins)",
-    "10:29 pm — Codespace start/create: sukun-video-studio-5vp965jv5vvjfvj9j (Shutdown).",
-    "10:29 pm — Arjun: Vision classifier code update kiya. (+10 coins)",
-    "10:29 pm — Zara: Sign board & plate scan kiya. (+10 coins)",
-    "10:29 pm — Meera: Nayi city photos layi hoon. (+10 coins)",
-    "10:28 pm — GitHub connected: codexsukuna/sukuna-office-data (existing repo)."
+    "10:37 pm — Auto-work PAUSE kiya gaya."
   ],
   "gh": {
     "owner": "codexsukuna",
     "repo": "sukuna-office-data",
     "used": 48.1,
-    "lastCheck": 1798088474169,
+    "lastCheck": 1798093724263,
     "csName": "sukun-video-studio-5vp965jv5vvjfvj9j",
-    "csState": "Available",
+    "csState": "Shutdown",
     "isPublic": true,
     "coreCount": 4,
     "monthlyLimit": 120
   },
   "tripPhotos": [
+    {
+      "id": "trip-1798093749764",
+      "title": "Team Trip #6",
+      "caption": "Sabhi 14 agents ka mood full (100%).",
+      "addedAt": "2026-12-24T06:29:09.764Z"
+    },
+    {
+      "id": "trip-1798093749534",
+      "title": "Team Trip #5",
+      "caption": "Sabhi 14 agents ka mood full (100%).",
+      "addedAt": "2026-12-24T06:29:09.534Z"
+    },
+    {
+      "id": "trip-1798093749166",
+      "title": "Team Trip #4",
+      "caption": "Sabhi 14 agents ka mood full (100%).",
+      "addedAt": "2026-12-24T06:29:09.166Z"
+    },
+    {
+      "id": "trip-1798093748001",
+      "title": "Team Trip #3",
+      "caption": "Sabhi 14 agents ka mood full (100%).",
+      "addedAt": "2026-12-24T06:29:08.001Z"
+    },
+    {
+      "id": "trip-1798093741598",
+      "title": "Team Trip #2",
+      "caption": "Sabhi 14 agents ka mood full (100%).",
+      "addedAt": "2026-12-24T06:29:01.598Z"
+    },
     {
       "id": "trip-1798082303177",
       "title": "Team Trip #1",
@@ -189,14 +219,14 @@
       "addedAt": "2026-12-24T03:18:23.177Z"
     }
   ],
-  "autoRun": true,
+  "autoRun": false,
   "cycleCount": 4,
   "training": {
-    "queuedImages": 10,
-    "trainedImages": 20,
+    "queuedImages": 5,
+    "trainedImages": 25,
     "batchCount": 6,
     "lastBatchLabel": "Batch #6 · 5 photos (Meera → Dev)",
-    "activeStatus": "batch_delivered",
+    "activeStatus": "training_queued",
     "weekNumber": 1,
     "dayOfWeek": 1,
     "weeklyMeetingsDone": 0
